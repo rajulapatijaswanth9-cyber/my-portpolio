@@ -1,0 +1,81 @@
+body{
+    text-align: center;
+    background-color: aquamarine;
+font-size: 15px;
+    height: 100vh;
+}
+ .button:hover:hover{
+    background-color: rgba(234, 101, 189, 0.968);
+}
+button{
+    cursor: pointer;
+    height: 40px;
+    width: 140px;
+    border: 1px;
+    border-radius: 20px;
+    
+}
+.button{
+    background-color: white;
+}
+button {
+    background-color: aqua;
+}
+button:hover:hover{
+    background-color:rgb(45, 165, 155) ;
+}
+
+h1{
+    color: white;
+}
+h2{
+    color: rgb(22, 16, 99);
+}
+h3{
+    color: rgb(11, 6, 2);
+}
+header{
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+   
+   justify-content: center;
+   align-items: center;
+   padding: 20%;
+   border: 1px;
+   border-radius: ;
+}
+img
+{
+    height: 300px;
+    width: 250px;
+}
+main{
+    height: 100vh;
+    border: 1px solid gray;
+}
+div{
+    height: 100vh;
+    border: 1px solid gray;
+}
+section{
+    height: 100vh;
+    border: 1px solid gray;
+}
+ol{display: inline-block;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+li{
+    text-align: center;
+ justify-content: center;
+    align-items: center;
+    }
+footer{
+    height: 200px;
+    background-color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aliceblue;
+    
+}
